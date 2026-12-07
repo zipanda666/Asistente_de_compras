@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.camera.view.PreviewView
+            android:id="@+id/vista"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Vista de la cámara"
+            app:scaleType="fillCenter" />
+
+        <pe.utp.asistente.OverlayView
+            android:id="@+id/overlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/estado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite"
+        android:minLines="3"
+        android:padding="12dp"
+        android:text="Iniciando…"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="6dp">
+
+        <ImageView
+            android:id="@+id/miniRoi"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:background="#222222"
+            android:importantForAccessibility="no"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/diag"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:importantForAccessibility="no"
+            android:maxLines="14"
+            android:text="Diagnóstico del OCR: aquí aparece lo que lee."
+            android:textColor="#BBBBBB"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/bVer"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="¿Qué hay?"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/bAuto"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Modo automático"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/bHablar"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Hablar"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/bAyuda"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Ayuda"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/bPrecio"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Leer precio"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/bLista"
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:backgroundTint="#FFD400"
+            android:text="Lista guardada"
+            android:textColor="#000000"
+            android:textSize="22sp" />
+    </LinearLayout>
+</LinearLayout>

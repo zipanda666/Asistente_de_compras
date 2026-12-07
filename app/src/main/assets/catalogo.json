@@ -1,0 +1,10 @@
+{
+  "_aviso": "Precios por kilo ESTIMADOS y de ejemplo (soles). Reemplazar por los precios reales. La clave es el nombre de la clase del modelo (COCO, en inglés).",
+  "productos": {
+    "banana":   { "nombre": "plátano",   "precio_kg": 4.5 },
+    "apple":    { "nombre": "manzana",   "precio_kg": 6.0 },
+    "orange":   { "nombre": "naranja",   "precio_kg": 3.5 },
+    "broccoli": { "nombre": "brócoli",   "precio_kg": 6.0 },
+    "carrot":   { "nombre": "zanahoria", "precio_kg": 2.5 }
+  }
+}
